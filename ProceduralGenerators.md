@@ -1,6 +1,6 @@
-# 🗺️ Procedural Generators Plugin Home
+# 🗺️ ProceduralGenerators Plugin Home
 
-The **Procedural Generators** plugin (part of the ES4U toolchain) is a powerful, editor-focused system designed to rapidly create complex, structured virtual worlds—particularly infrastructure like roads, buildings, and specialized areas—within Unreal Engine.
+The **ProceduralGenerators** plugin (part of the ES4U toolchain) is a powerful, editor-focused system designed to rapidly create complex, structured virtual worlds—particularly infrastructure like roads, buildings, and specialized areas—within Unreal Engine.
 
 It operates on the principle of **Scriptable Generation**, where the creation logic is exposed to Blueprint for flexible, non-destructive editing and iteration directly within the editor.
 
